@@ -17,19 +17,19 @@ O projeto visa oferecer uma plataforma para que os clientes do setor imobiliári
 | ---- | -------------------------------------------------------------------- | ---------- | ------------ | -------------------------------------------------------------------------------------- |
 | [[RF01]] | O sistema deve permitir a criação de tarefas para os edifícios.      | Alta       | Nenhuma      | A tarefa deve ser criada com título, descrição, status e membro responsável.           |
 | [[RF02]] | O sistema deve permitir a atribuição de tarefas a membros da equipe. | Alta       | RF01         | A tarefa criada deve poder ser atribuída a um membro da equipe.                        |
-| [[RF03]] | O sistema deve permitir a adição de comentários nas tarefas.         | Alta       | RF01, RF02   | O comentário deve ser registrado e visível na tela de detalhes da tarefa.              |
-| [[RF04]] | O sistema deve permitir a filtragem das tarefas.                     | Alta       | RF01         | O sistema deve aplicar filtros por status, responsável, intervalo de datas e edifício. |
-| [[RF05]] | O sistema deve exibir uma lista de tarefas por edifício.             | Alta       | RF04         | A lista deve ser filtrada pelo edifício associado a cada tarefa.                       |
+| [[RF03]] | O sistema deve permitir a adição de comentários nas tarefas.         | Alta       | [[RF01]], [[RF02]]   | O comentário deve ser registrado e visível na tela de detalhes da tarefa.              |
+| [[RF04]] | O sistema deve permitir a filtragem das tarefas.                     | Alta       | [[RF01]]         | O sistema deve aplicar filtros por status, responsável, intervalo de datas e edifício. |
+| [[RF05]] | O sistema deve exibir uma lista de tarefas por edifício.             | Alta       | [[RF04]]         | A lista deve ser filtrada pelo edifício associado a cada tarefa.                       |
 
 
 ## Requisitos Não Funcionais
 | ID    | Descrição do Requisito                                         | Prioridade | Critérios de Aceitação                                                                          |
 | ----- | -------------------------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------- |
-| RNF01 | O sistema deve ser desenvolvido utilizando Laravel 10 com REST | Alta       | O sistema deve ser desenvolvido no framework Laravel 10 utilizando uma arquitetura RESTful.     |
-| RNF02 | O código deve seguir os padrões PRS-12 de codificação.         | Alta       | O código deve ser organizado e legível, com uso de PSR-12 para garantir consistência.           |
-| RNF03 | O sistema deve wer contêinerizado com Docker                   | Média      | O sistema deve ser capaz de rodar em contêineres Docker para facilitar a implantação.           |
-| RNF04 | O sistema deve incluir testes unitários                        | Alta       | O código deve ter cobertura de testes unitários para garantir sua confiabilidade.               |
-| RNF05 | O sistema deve ser escalável e de fácil manutenção             | Alta       | O código deve ser modular e fácil de escalar conforme o aumento de usuários ou funcionalidades. |
+| [[RNF01]] | O sistema deve ser desenvolvido utilizando Laravel 10 com REST | Alta       | O sistema deve ser desenvolvido no framework Laravel 10 utilizando uma arquitetura RESTful.     |
+| [[RNF02]] | O código deve seguir os padrões PRS-12 de codificação.         | Alta       | O código deve ser organizado e legível, com uso de PSR-12 para garantir consistência.           |
+| [[RNF03]] | O sistema deve wer contêinerizado com Docker                   | Média      | O sistema deve ser capaz de rodar em contêineres Docker para facilitar a implantação.           |
+| [[RNF04]] | O sistema deve incluir testes unitários                        | Alta       | O código deve ter cobertura de testes unitários para garantir sua confiabilidade.               |
+| [[RNF05]] | O sistema deve ser escalável e de fácil manutenção             | Alta       | O código deve ser modular e fácil de escalar conforme o aumento de usuários ou funcionalidades. |
 
 
 ## Restrições
